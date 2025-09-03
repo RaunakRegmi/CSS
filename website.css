@@ -1,0 +1,12 @@
+.body{
+   
+}
+
+.circle{
+    height: 100px;
+    width: 100px;
+    background-color: burlywood;
+    border-radius: 50%;
+    display: inline-block;
+}
+
